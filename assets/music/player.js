@@ -35,7 +35,7 @@
     styleEl.textContent = '@keyframes mp-spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}';
     document.head.appendChild(styleEl);
 
-    var audio = new Audio(); audio.preload = 'auto'; audio.volume = 0.7; audio.src = s.url;
+    var audio = new Audio(); audio.preload = 'none'; audio.volume = 0.7; audio.src = s.url;
     var playing = false;
     var lrcData = (function(lrc) {
         if (!lrc) return [];
